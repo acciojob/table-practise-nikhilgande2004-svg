@@ -1,17 +1,14 @@
-/*  your css code here. If applicable */
-table,
-th,
-tr,
-td {
-  border: 1px solid black;
-}
-
 table {
   background-color: yellow;
-  border-collapse: collapse;
+  border: 2px solid black;
 }
 
 th,
 td {
-  padding: 8px 12px;
+  border: 2px solid black;
+  padding: 6px;
+}
+
+th {
+  font-weight: bold;
 }
